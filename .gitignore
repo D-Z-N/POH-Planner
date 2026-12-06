@@ -1,0 +1,11 @@
+.gradle/
+build/
+out/
+.tmp/
+*.class
+.idea/
+*.iml
+.vscode/
+AGENTS.md
+run-poh-planner.bat
+
